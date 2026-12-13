@@ -1,0 +1,29 @@
+GMAIL WEB APPLICATION — MANUAL QA PORTFOLIO v2.4
+
+README.md
+PORTFOLIO_CONTENTS.txt
+
+01_Project_Documentation/
+  Gmail_SRS_Requirements_Baseline_v3.0.docx
+  Gmail_SRS_Requirements_Baseline_v3.0.pdf
+  Gmail_Software_Test_Plan_v2.0.docx
+  Gmail_Software_Test_Plan_v2.0.pdf
+  Gmail_Test_Summary_Report_v2.0.docx
+  Gmail_Test_Summary_Report_v2.0.pdf
+
+02_Test_Artifacts/
+  Gmail_QA_Test_Cases_and_Traceability_v2.2.xlsx
+
+03_Defect_Management/
+  Gmail_Defect_Register_and_Regression_Plan_v2.0.docx
+  Gmail_Defect_Register_and_Regression_Plan_v2.0.pdf
+
+04_Project_Overview/
+  Gmail_QA_Project_Overview_v2.4.docx
+  Gmail_QA_Project_Overview_v2.4.pdf
+  GitHub_Project_Description.md
+
+05_Evidence/
+  README.md
+
+Evidence note: no original screenshots or recordings were included in this source archive. No evidence is fabricated or implied.
