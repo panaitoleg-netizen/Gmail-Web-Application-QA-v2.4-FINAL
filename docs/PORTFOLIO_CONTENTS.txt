@@ -23,7 +23,7 @@ SUPPORTING DOCUMENTATION (docs/)
 
 REPORTS (reports/)
   reports/Gmail_QA_Project_Overview_v2.4.pdf
-  Gmail_Test_Summary_Report_v2.0.pdf
+  reports/Gmail_Test_Summary_Report_v2.0.pdf
 
 TEST ARTIFACTS (repository root)
   Gmail_QA_Test_Cases_and_Traceability_v2.2.xlsx
