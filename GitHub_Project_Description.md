@@ -1,7 +1,7 @@
 # Gmail Web Application — Manual QA Portfolio
 
-Manual QA portfolio featuring an 80-case risk-prioritized test suite, an RTM subset, five source-reported findings and defect-specific regression scenarios. Built from an anonymized portfolio baseline derived from SRS v3.0, STP v2.1, STD(3).xlsx and STR v3.0.
+A structured manual QA portfolio for the Gmail web application, prepared for portfolio review from an anonymized project baseline. It demonstrates requirements analysis, risk-based test design, traceability, defect documentation and regression planning.
 
-**Test coverage:** Registration, authentication, email composition and delivery, attachments, search, labels, mailbox management, GUI, usability, localization and browser compatibility.
+**Included:** an 80-case risk-prioritized test suite, an RTM subset, five findings reported in the source baseline, defect-specific regression scenarios, and consolidated test documentation.
 
-**Execution integrity:** Historical source results are clearly distinguished from the curated 80-case selection. All five source-reported failures have regression checks; retests are marked Not Run because no post-fix evidence was supplied.
+**Execution status:** the documentation package is ready for review; historical source execution results are reported separately from the curated 80-case suite. Regression retests remain **Not Run** because no post-fix execution evidence was supplied. This is an independent portfolio exercise, not an official Gmail audit or a claim of affiliation with Google.
