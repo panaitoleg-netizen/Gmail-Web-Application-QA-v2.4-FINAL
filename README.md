@@ -24,7 +24,7 @@ This independent portfolio exercise applies a structured manual QA approach to a
 
 | Priority | Artifact | What it contains |
 |---|---|---|
-| 1 | [Project overview (PDF)](Gmail_QA_Project_Overview_v2.4.pdf) | Project context, objectives and scope |
+| 1 | [Project overview (PDF)](reports/Gmail_QA_Project_Overview_v2.4.pdf) | Project context, objectives and scope |
 | 2 | [Test cases and traceability (XLSX)](Gmail_QA_Test_Cases_and_Traceability_v2.2.xlsx) | 80 risk-prioritized test cases and traceability |
 | 3 | [Test summary report (PDF)](reports/Gmail_Test_Summary_Report_v2.0.pdf) | Summary of the source execution results and project limitations |
 
@@ -34,7 +34,7 @@ The repository keeps the three main review files easy to find. Additional docume
 
 | Document | Editable source | Read-only copy |
 |---|---|---|
-| Project overview | [DOCX](docs/Gmail_QA_Project_Overview_v2.4.docx) | [PDF](Gmail_QA_Project_Overview_v2.4.pdf) |
+| Project overview | [DOCX](docs/Gmail_QA_Project_Overview_v2.4.docx) | [PDF](reports/Gmail_QA_Project_Overview_v2.4.pdf) |
 | SRS — Requirements baseline | [DOCX](docs/Gmail_SRS_Requirements_Baseline_v3.0.docx) | [PDF](docs/Gmail_SRS_Requirements_Baseline_v3.0.pdf) |
 | Software Test Plan | [DOCX](docs/Gmail_Software_Test_Plan_v2.0.docx) | [PDF](docs/Gmail_Software_Test_Plan_v2.0.pdf) |
 | Defect register and regression plan | [DOCX](docs/Gmail_Defect_Register_and_Regression_Plan_v2.0.docx) | [PDF](docs/Gmail_Defect_Register_and_Regression_Plan_v2.0.pdf) |
@@ -69,7 +69,7 @@ Test analysis · Test design · Risk-based testing · Functional testing · Requ
 - [Editable project documentation](docs/)
 - [Read-only project reports](reports/)
 - [Project description](GitHub_Project_Description.md)
-- [Portfolio contents and file inventory](PORTFOLIO_CONTENTS.txt)
+- [Portfolio contents and file inventory](docs/PORTFOLIO_CONTENTS.txt)
 - [Packaging and consistency audit notes](docs/PORTFOLIO_AUDIT_NOTES.md)
 
 ---
