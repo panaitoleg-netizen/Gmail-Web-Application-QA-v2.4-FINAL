@@ -2,7 +2,7 @@ GMAIL WEB APPLICATION — MANUAL QA PORTFOLIO v2.4
 
 RECRUITER ENTRY POINTS (repository root)
   README.md
-  Gmail_QA_Project_Overview_v2.4.pdf
+  reports/Gmail_QA_Project_Overview_v2.4.pdf
   Gmail_QA_Test_Cases_and_Traceability_v2.2.xlsx
 
 SUPPORTING DOCUMENTATION (docs/)
@@ -22,7 +22,7 @@ SUPPORTING DOCUMENTATION (docs/)
     PORTFOLIO_AUDIT_NOTES.md
 
 REPORTS (reports/)
-  Gmail_QA_Project_Overview_v2.4.pdf
+  reports/Gmail_QA_Project_Overview_v2.4.pdf
   Gmail_Test_Summary_Report_v2.0.pdf
 
 TEST ARTIFACTS (repository root)
