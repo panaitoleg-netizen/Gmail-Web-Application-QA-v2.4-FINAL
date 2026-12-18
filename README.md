@@ -66,8 +66,7 @@ Test analysis · Test design · Risk-based testing · Functional testing · Requ
 
 ## Repository guide
 
-- [Editable project documentation](docs/)
-- [Read-only project reports](reports/)
+- Editable project documentation and read-only reports are grouped under `docs/` and `reports/`.
 - [Project description](GitHub_Project_Description.md)
 - [Portfolio contents and file inventory](docs/PORTFOLIO_CONTENTS.txt)
 - [Packaging and consistency audit notes](docs/PORTFOLIO_AUDIT_NOTES.md)
