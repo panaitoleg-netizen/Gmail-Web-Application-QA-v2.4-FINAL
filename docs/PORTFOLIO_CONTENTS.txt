@@ -1,31 +1,31 @@
 GMAIL WEB APPLICATION — MANUAL QA PORTFOLIO v2.4
 
-START HERE
+RECRUITER ENTRY POINTS (repository root)
   README.md
   Gmail_QA_Project_Overview_v2.4.pdf
   Gmail_QA_Test_Cases_and_Traceability_v2.2.xlsx
-  Gmail_Test_Summary_Report_v2.0.pdf
 
-PROJECT RECORDS
-  GitHub_Project_Description.md
-  PORTFOLIO_CONTENTS.txt
-  PORTFOLIO_AUDIT_NOTES.md
+SUPPORTING DOCUMENTATION (docs/)
+  Editable sources (DOCX):
+    Gmail_QA_Project_Overview_v2.4.docx
+    Gmail_SRS_Requirements_Baseline_v3.0.docx
+    Gmail_Software_Test_Plan_v2.0.docx
+    Gmail_Defect_Register_and_Regression_Plan_v2.0.docx
+    Gmail_Test_Summary_Report_v2.0.docx
+  Reference PDFs:
+    Gmail_SRS_Requirements_Baseline_v3.0.pdf
+    Gmail_Software_Test_Plan_v2.0.pdf
+    Gmail_Defect_Register_and_Regression_Plan_v2.0.pdf
+  Project records:
+    GitHub_Project_Description.md
+    PORTFOLIO_CONTENTS.txt
+    PORTFOLIO_AUDIT_NOTES.md
 
-EDITABLE DOCUMENTATION (DOCX)
-  Gmail_QA_Project_Overview_v2.4.docx
-  Gmail_SRS_Requirements_Baseline_v3.0.docx
-  Gmail_Software_Test_Plan_v2.0.docx
-  Gmail_Defect_Register_and_Regression_Plan_v2.0.docx
-  Gmail_Test_Summary_Report_v2.0.docx
-
-READ-ONLY DOCUMENTATION (PDF)
+REPORTS (reports/)
   Gmail_QA_Project_Overview_v2.4.pdf
-  Gmail_SRS_Requirements_Baseline_v3.0.pdf
-  Gmail_Software_Test_Plan_v2.0.pdf
-  Gmail_Defect_Register_and_Regression_Plan_v2.0.pdf
   Gmail_Test_Summary_Report_v2.0.pdf
 
-TEST ARTIFACTS
+TEST ARTIFACTS (repository root)
   Gmail_QA_Test_Cases_and_Traceability_v2.2.xlsx
 
 EVIDENCE
@@ -35,4 +35,4 @@ EVIDENCE
 INTEGRITY NOTE
   The curated suite contains 80 risk-prioritized test cases. The source baseline reports five findings.
   Historical execution results are separate from the curated 80-case suite.
-  Regression retests remain Not Run because no post-fix execution evidence was supplied.
+  Regression retests are documented as Not Run because no post-fix execution evidence was supplied.
