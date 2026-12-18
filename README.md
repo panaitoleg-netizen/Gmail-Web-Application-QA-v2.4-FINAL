@@ -2,13 +2,11 @@
 
 **Portfolio version:** v2.4  
 **Project type:** Manual QA / Web Application Testing  
-**Review status:** The documentation package is organized and ready for portfolio review. It contains a curated 80-case risk-prioritized suite and supporting QA artifacts. Historical source execution results are reported separately; no new execution or post-fix retest is claimed.
+**Review status:** The documentation package is prepared for portfolio review. It includes an 80-case risk-prioritized test suite and supporting QA documentation.
 
 ## Project overview
 
-This portfolio demonstrates a structured manual QA approach applied to the Gmail web application using an anonymized project baseline. It showcases requirements analysis, test planning, risk-based test design, requirements traceability, defect communication, regression planning and test reporting.
-
-The portfolio is an independent QA documentation exercise. It is not an official Gmail audit and does not describe Google's internal implementation.
+This independent portfolio exercise applies a structured manual QA approach to an anonymized Gmail web application project baseline. It demonstrates requirements analysis, test planning, risk-based test design, traceability, defect communication, regression planning and test reporting. It is not an official Gmail audit and does not describe Google's internal implementation.
 
 ## Scope of test coverage
 
@@ -26,50 +24,54 @@ The portfolio is an independent QA documentation exercise. It is not an official
 
 | Priority | Artifact | What it contains |
 |---|---|---|
-| 1 | [Project overview (PDF)](Gmail_QA_Project_Overview_v2.4.pdf) | Short introduction to the project and its scope |
+| 1 | [Project overview (PDF)](Gmail_QA_Project_Overview_v2.4.pdf) | Project context, objectives and scope |
 | 2 | [Test cases and traceability (XLSX)](Gmail_QA_Test_Cases_and_Traceability_v2.2.xlsx) | 80 risk-prioritized test cases and traceability |
-| 3 | [Test summary report (PDF)](Gmail_Test_Summary_Report_v2.0.pdf) | Consolidated summary of the source results and limitations |
+| 3 | [Test summary report (PDF)](reports/Gmail_Test_Summary_Report_v2.0.pdf) | Summary of the source execution results and project limitations |
 
 ## Supporting documentation
 
-Editable DOCX versions are provided for reviewers who want to inspect or reuse the documentation. PDF versions are provided for convenient reading.
+The repository keeps the three main review files easy to find. Additional documents are grouped by purpose. DOCX files are editable sources; PDFs are read-only copies for convenient review.
 
 | Document | Editable source | Read-only copy |
 |---|---|---|
-| Project overview | [DOCX](Gmail_QA_Project_Overview_v2.4.docx) | [PDF](Gmail_QA_Project_Overview_v2.4.pdf) |
-| SRS — Requirements baseline | [DOCX](Gmail_SRS_Requirements_Baseline_v3.0.docx) | [PDF](Gmail_SRS_Requirements_Baseline_v3.0.pdf) |
-| Software Test Plan | [DOCX](Gmail_Software_Test_Plan_v2.0.docx) | [PDF](Gmail_Software_Test_Plan_v2.0.pdf) |
-| Defect register and regression plan | [DOCX](Gmail_Defect_Register_and_Regression_Plan_v2.0.docx) | [PDF](Gmail_Defect_Register_and_Regression_Plan_v2.0.pdf) |
-| Test Summary Report | [DOCX](Gmail_Test_Summary_Report_v2.0.docx) | [PDF](Gmail_Test_Summary_Report_v2.0.pdf) |
+| Project overview | [DOCX](docs/Gmail_QA_Project_Overview_v2.4.docx) | [PDF](Gmail_QA_Project_Overview_v2.4.pdf) |
+| SRS — Requirements baseline | [DOCX](docs/Gmail_SRS_Requirements_Baseline_v3.0.docx) | [PDF](docs/Gmail_SRS_Requirements_Baseline_v3.0.pdf) |
+| Software Test Plan | [DOCX](docs/Gmail_Software_Test_Plan_v2.0.docx) | [PDF](docs/Gmail_Software_Test_Plan_v2.0.pdf) |
+| Defect register and regression plan | [DOCX](docs/Gmail_Defect_Register_and_Regression_Plan_v2.0.docx) | [PDF](docs/Gmail_Defect_Register_and_Regression_Plan_v2.0.pdf) |
+| Test Summary Report | [DOCX](docs/Gmail_Test_Summary_Report_v2.0.docx) | [PDF](reports/Gmail_Test_Summary_Report_v2.0.pdf) |
 
-Additional project records:
+## Test suite and execution context
 
-- [Project description](GitHub_Project_Description.md)
-- [Portfolio contents and file inventory](PORTFOLIO_CONTENTS.txt)
-- [Packaging and consistency audit notes](PORTFOLIO_AUDIT_NOTES.md)
+The curated portfolio contains **80 risk-prioritized test cases**. The anonymized source baseline reports **five findings** and includes corresponding defect-specific regression scenarios.
 
-## Test suite and execution integrity
+The historical source execution results are presented separately from the curated 80-case suite. Regression retests are documented as **Not Run**, as no post-fix execution evidence was included in the supplied baseline. The portfolio therefore distinguishes test design, historical execution records and post-fix verification without implying that they are the same activity.
 
-The curated portfolio includes **80 risk-prioritized test cases**. The source baseline also reports **five findings**, with corresponding defect-specific regression scenarios.
-
-Historical execution results belong to the supplied source baseline. They must not be interpreted as a fresh execution of all 80 curated cases. Regression retests are recorded as **Not Run** because no post-fix execution evidence was supplied. No defect should be considered fixed without a documented retest and supporting evidence.
+The source baseline also contains known data inconsistencies for **TC-GUI-005** and **TC-US-017**. These are retained and documented in the audit notes so that the source record is transparent.
 
 ## Evidence status
 
-The supplied source archive did not include original screenshots or screen recordings. This repository therefore does not present fabricated or illustrative images as execution evidence. Any future evidence should be genuine, captured during an actual test or retest, linked to the relevant test or defect ID, and accompanied by environment details.
+The supplied source archive did not include original screenshots or screen recordings. No illustrative or fabricated images are presented as execution evidence. Any future evidence should be genuine, captured during an actual test or retest, linked to the relevant test or defect ID, and accompanied by environment details.
 
 ## Important limitations
 
 - This is an independent manual QA portfolio and documentation exercise, not an official Gmail audit or a statement about Google's internal implementation.
 - Historical source results and the curated 80-case suite are separate reporting views.
-- Regression retests remain **Not Run** in the absence of post-fix evidence.
-- The source baseline contains known inconsistencies for TC-GUI-005 and TC-US-017; they remain disclosed in the audit notes rather than being silently reconciled.
+- Regression retests remain **Not Run** pending post-fix execution evidence.
+- Known source-data inconsistencies are disclosed rather than silently reconciled.
 - Use synthetic test data only. Do not publish real account credentials, personal messages or personal data.
 
 ## Skills demonstrated
 
 Test analysis · Test design · Risk-based testing · Functional testing · Requirements traceability · Defect reporting · Regression test design · Test documentation · QA reporting
 
+## Repository guide
+
+- [Editable project documentation](docs/)
+- [Read-only project reports](reports/)
+- [Project description](GitHub_Project_Description.md)
+- [Portfolio contents and file inventory](PORTFOLIO_CONTENTS.txt)
+- [Packaging and consistency audit notes](docs/PORTFOLIO_AUDIT_NOTES.md)
+
 ---
 
-*The v2.4 package is ready for portfolio review as a documentation deliverable. Its historical execution limitations and evidence gaps are explicitly disclosed.*
+*The v2.4 documentation package is ready for portfolio review. Historical execution context and evidence limitations are disclosed in the relevant sections.*
